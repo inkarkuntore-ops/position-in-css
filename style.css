@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 2000px;
+}
+
+.position {
+  margin: 10px;
+}
+
+.static {
+  position: static;
+  left: 50px;
+  background-color: gray;
+  border: 2px solid black;
+  height: 100px;
+  width: 20%;
+}
+
+.relative {
+  position: relative;
+  left: 50px;
+  background-color: blue;
+  width: 20%;
+  height: 100px;
+  color: white;
+  text-align: center;
+}
+
+.blocks {
+  background-color: lightblue;
+  width: 200px;
+  height: 100px;
+  text-align: center;
+}
+
+.card {
+  position: relative;
+  background-color: lightgray;
+  width: 300px;
+  height: 200px;
+}
+
+.new {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+}
+.sticky {
+  position: sticky;
+  background-color: black;
+  color: white;
+  height: 50px;
+  width: 100%;
+  text-align: center;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: green;
+  color: white;
+  padding: 15px;
+}
